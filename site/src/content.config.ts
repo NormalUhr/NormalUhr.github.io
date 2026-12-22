@@ -38,6 +38,8 @@ const notes = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/notes' }),
   schema: z.object({
     date: z.coerce.date(),
+    /** Most posts have none; one that does shows it on its own line above the text. */
+    title: z.string().optional(),
     origin: z.enum(['en', 'zh', 'both']),
     draft: z.boolean().default(false),
   }),

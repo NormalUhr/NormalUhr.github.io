@@ -132,6 +132,7 @@ p.lede { font-size: 17.5px; line-height: 1.58; color: var(--ink-soft); margin: 0
 .note .bd > :first-child { margin-top: 0; }
 .note .bd > :last-child { margin-bottom: 0; }
 .note .bd p { margin: 0 0 .5em; font-size: 14px; line-height: 1.55; color: var(--ink); }
+.note .bd .nt { margin: 0 0 .4em; font-family: var(--serif), var(--cjk); font-size: 15.5px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; color: var(--ink-strong); }
 .note .bd blockquote { margin: 0 0 .7em; padding-left: 13px; border-left: 2px solid var(--vermilion); font-style: italic; }
 .note .bd blockquote p { color: var(--ink-soft); }
 
@@ -154,6 +155,7 @@ p.lede { font-size: 17.5px; line-height: 1.58; color: var(--ink-soft); margin: 0
 .notes.full .note .w { font-variant-numeric: tabular-nums; }
 .notes.full .note .bd { margin-top: 0; max-width: 74ch; }
 .notes.full .note .bd p { font-size: 16.5px; line-height: 1.72; }
+.notes.full .note .bd .nt { font-size: 19.5px; margin-bottom: .5em; }
 .notes.full .note .bd[lang="zh"] p { line-height: 1.9; }
 .notes.full .note .xlat { grid-column: 2; }
 @media (max-width: 640px) {

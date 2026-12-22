@@ -8,6 +8,8 @@ interface Props { lang: Lang; notes: NoteEntry[]; compact?: boolean }
 const { lang, notes, compact = false } = Astro.props
 const L = t(lang)
 const rendered = await Promise.all(notes.map(async (n) => ({ n, Content: (await render(n)).Content })))
+// The home page lists posts under its own h2, the Posts page under its h1.
+const Title = compact ? 'h3' : 'h2'
 
 // The compact column is a teaser, so a note too long for it is cut off there and links to
 // its full text. A Chinese character takes about twice the width of a Latin one, so weigh
@@ -32,7 +34,10 @@ const weigh = (s: string) =>
               {compact ? dateISO(n.data.date).slice(5) : dateISO(n.data.date)}
             </time>
           </div>
-          <div class="bd" lang={lang}><Content /></div>
+          <div class="bd" lang={lang}>
+            {n.data.title && <Title class="nt">{n.data.title}</Title>}
+            <Content />
+          </div>
           {from && (
             <p class="xlat" lang={lang}>
               {fill(L.translated, { lang: L.langName[from] })}

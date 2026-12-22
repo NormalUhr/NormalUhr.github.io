@@ -1,5 +1,6 @@
 ---
 date: 2026-12-21
+title: 我为什么不想写 Paper 了
 origin: both
 ---
 
