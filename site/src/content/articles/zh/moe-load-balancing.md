@@ -1,7 +1,7 @@
 ---
 title: "关于 MoE 大模型负载均衡策略演进的回顾：坑点与经验教训"
 date: 2025-01-15
-category: systems
+category: archive
 tags: ["MoE"]
 ---
 

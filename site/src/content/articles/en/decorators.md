@@ -1,7 +1,7 @@
 ---
 title: "Decorators in Machine Learning Projects"
 date: 2025-04-10
-category: systems
+category: archive
 tags: ["Python"]
 ---
 

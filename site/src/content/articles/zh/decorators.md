@@ -1,7 +1,7 @@
 ---
 title: "机器学习中的装饰器"
 date: 2025-04-10
-category: systems
+category: archive
 tags: ["Python"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "A Review on the Evolvement of Load Balancing Strategy in MoE LLMs: Pitfalls and Lessons"
 date: 2025-01-15
-category: systems
+category: archive
 tags: ["MoE"]
 ---
 

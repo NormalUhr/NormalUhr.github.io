@@ -54,7 +54,7 @@ export const SERIES: Series[] = [
   {
     id: 'grpo-line',
     category: 'post-training',
-    name: { en: 'The GRPO lineage', zh: 'GRPO 的谱系' },
+    name: { en: 'The GRPO series', zh: 'GRPO 的谱系' },
   },
   {
     id: 'mantan-cpp',
